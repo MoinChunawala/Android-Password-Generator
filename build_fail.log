@@ -1,0 +1,66 @@
+.\gradlew.bat : 
+At line:1 char:63
++ ... Android\Android 
+Studio\jbr"; 
+.\gradlew.bat 
+assembleDebug 2>&1 | 
+Out-F ...
++                         
+         ~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (:  
+  String) [], RemoteExc   
+ eption
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+A problem occurred 
+configuring project 
+':app'.
+> Could not create an 
+instance of type com.andro
+id.build.api.variant.impl.
+ApplicationVariantImpl.
+   > Namespace not 
+specified. Specify a 
+namespace in the module's 
+build file. See https://d.
+android.com/r/tools/upgrad
+e-assistant/set-namespace 
+for information about 
+setting the namespace.
+     
+     If you've specified 
+the package attribute in 
+the source 
+AndroidManifest.xml, you 
+can use the AGP Upgrade 
+Assistant to migrate to 
+the namespace value in 
+the build file. Refer to h
+ttps://d.android.com/r/too
+ls/upgrade-assistant/agp-u
+pgrade-assistant for 
+general information about 
+using the AGP Upgrade 
+Assistant.
+
+* Try:
+> Run with --stacktrace 
+option to get the stack 
+trace.
+> Run with --info or 
+--debug option to get 
+more log output.
+> Run with --scan to get 
+full insights.
+> Get more help at 
+https://help.gradle.org.
+
+BUILD FAILED in 7s
